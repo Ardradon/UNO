@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="8" y="6" width="48" height="52" rx="8" fill="#e4462a"/>
+  <ellipse cx="32" cy="32" rx="20" ry="26" fill="#ffffff" transform="rotate(-18 32 32)"/>
+  <text x="32" y="41" font-family="Arial, sans-serif" font-size="20" font-weight="900"
+        fill="#e4462a" text-anchor="middle" transform="rotate(-18 32 32)">UNO</text>
+</svg>
